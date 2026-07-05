@@ -9,7 +9,7 @@
 
 const SITE_CONFIG = window.SITE_CONFIG = {
     // 基础信息
-    username: 'Turakki404',                    // GitHub用户名（必填）
+    username: 'Turaki404',                    // GitHub用户名（必填）
     signature: '✨ 漂浮于幻想乡的开发者 ✨',   // 个性签名
 
     // 头像配置
@@ -20,7 +20,7 @@ const SITE_CONFIG = window.SITE_CONFIG = {
     discord: 'https://discord.com/users/1487853243722895494',           // Discord邀请链接
     telegram: 'https://t.me/Turaki404',                // Telegram链接或用户名
     steam: 'https://steamcommunity.com/id/Ko1shiOvO/',  // Steam个人资料
-    github: 'https://github.com/Turakki404',            // GitHub个人资料
+    github: 'https://github.com/Turaki404',            // GitHub个人资料
 
     // GitHub API配置（可选）
     // githubToken: null,  // 如果有Token可以提高API限制（60 req/hr -> 6000 req/hr）
