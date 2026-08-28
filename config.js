@@ -6,7 +6,6 @@
    所有配置都在 SITE_CONFIG 对象中
 
    ============================================ */
-
 const SITE_CONFIG = window.SITE_CONFIG = {
     // 基础信息
     username: 'Turaki404',                    // GitHub用户名（必填）

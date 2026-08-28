@@ -112,7 +112,7 @@ document.addEventListener('DOMContentLoaded', async () => {
 
     updateUserInfo();
 
-
+    updateFavicon();
 
     // 更新社交链接
 
@@ -419,13 +419,14 @@ function initParticles() {
 }
 
 
-
-// ============================================
-
-// 2. 用户信息更新
-
-// ============================================
-
+function updateFavicon() {
+    const favicon = document.getElementById('site-favicon');
+    const currentUsername = typeof CONFIG !== 'undefined' ? CONFIG.username : username;
+    
+    if (favicon && currentUsername) {
+        favicon.href = `https://github.com/${currentUsername}.png`;
+    }
+}
 
 
 function updateUserInfo() {
