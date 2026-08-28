@@ -23,7 +23,7 @@ const SITE_CONFIG = window.SITE_CONFIG = {
     github: 'https://github.com/Turaki404',            // GitHub个人资料
 
     // GitHub API配置（可选）
-    // githubToken: null,  // 如果有Token可以提高API限制（60 req/hr -> 6000 req/hr）
+    githubToken: "${GITHUB_TOKEN}",  // 如果有Token可以提高API限制（60 req/hr -> 6000 req/hr）
     // 注意：不要将Token提交到公共仓库！
 
     // 显示设置
